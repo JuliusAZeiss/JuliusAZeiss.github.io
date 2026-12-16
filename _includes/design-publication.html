@@ -7,6 +7,7 @@
     <p class="entry-meta">{% if publication.type == 'preprint' %}Preprint{% if publication.venue %} · {{ publication.venue }}{% endif %}{% else %}{{ publication.venue }}{% endif %}{% if publication.status %} · {{ publication.status }}{% endif %}</p>
     <h3 class="entry-title" itemprop="headline"><a href="{{ publication.url | relative_url }}">{{ publication.title }}</a></h3>
     {% if publication.authors %}<p class="entry-meta" itemprop="author">{{ publication.authors }}</p>{% endif %}
+    {% if publication.note %}<div class="entry-summary">{{ publication.note | markdownify }}</div>{% endif %}
     {% if publication.excerpt and publication.excerpt != '' %}<div class="entry-summary">{{ publication.excerpt | markdownify }}</div>{% endif %}
     <div class="entry-links">
       {% if publication.paperurl %}<a href="{% if publication.paperurl contains '://' %}{{ publication.paperurl }}{% else %}{{ publication.paperurl | relative_url }}{% endif %}">{% if publication.arxiv %}arXiv:{{ publication.arxiv }}{% elsif publication.hexagon %}Hexagon:{{ publication.hexagon }}{% else %}Read paper{% endif %} <span aria-hidden="true">↗</span></a>{% endif %}

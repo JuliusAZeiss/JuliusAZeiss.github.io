@@ -9,6 +9,7 @@ authors: "Julius A. Zeiss"
 hexagon: "2612.00375v1"
 paperurl: "https://hexagonmath.org/2612.00375v1"
 citation: "Julius A. Zeiss (2026). <i>The power of PPT in Bose-symmetric extensions</i>. Hexagon preprint hexagon:2612.00375v1."
+note: "Extended by [The Power of PPT in Quantum de Finetti Theorems](/publication/ppt-quantum-de-finetti-theorems/) (arXiv:2612.25029), joint work with Mario Berta."
 # Abstract verified against hexagon:2612.00375v1 on 2026-12-05.
 mathjax: true
 abstract: |
